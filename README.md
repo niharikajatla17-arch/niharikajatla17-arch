@@ -13,3 +13,27 @@
 [![](https://komarev.com/ghpvc/?username=niharikajatla17-arch&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+<!-- SNAKE CONTRIBUTION ANIMATION START -->
+
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/niharikajatla17-arch/github-snake/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/niharikajatla17-arch/github-snake/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/niharikajatla17-arch/github-snake/output/github-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
+</p>
+
+<!-- SNAKE CONTRIBUTION ANIMATION END -->
